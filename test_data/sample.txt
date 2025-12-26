@@ -1,0 +1,5 @@
+
+            This is a sample document for RAG testing.
+            The AI Chat Application uses Retrieval-Augmented Generation to provide context-aware responses.
+            Mistral is a powerful language model that can understand and generate human-like text.
+            
